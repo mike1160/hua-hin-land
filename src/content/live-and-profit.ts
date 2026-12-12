@@ -18,7 +18,7 @@ const en: LiveAndProfitContent = {
     { label: 'Total land purchase (4 rai 2 ngan)', value: '฿10,350,000' },
     { label: 'Land cost per 1-rai plot (÷3.5)', value: 'Under ฿2.5M', highlight: true },
     { label: 'Pool villas on Soi 112 start at', value: '฿15M+' },
-    { label: 'Potential margin per villa sold', value: '฿12M+', highlight: true },
+    { label: 'Indicative margin per villa (฿15M − land ฿2.5M − build ฿8–12M)', value: '฿0.5–4.5M', highlight: true },
   ],
   calcNote: 'Illustrative example — actual returns depend on build costs, subdivision permits and market conditions.',
 }
@@ -32,7 +32,7 @@ const th: LiveAndProfitContent = {
     { label: 'ราคาซื้อที่ดินทั้งหมด (4 ไร่ 2 งาน)', value: '฿10,350,000' },
     { label: 'ต้นทุนที่ดินต่อแปลง 1 ไร่ (÷3.5)', value: 'ต่ำกว่า ฿2.5M', highlight: true },
     { label: 'วิลล่าพร้อมสระว่ายน้ำบนซอย 112 เริ่มต้นที่', value: '฿15M+' },
-    { label: 'กำไรที่เป็นไปได้ต่อวิลล่าที่ขาย', value: '฿12M+', highlight: true },
+    { label: 'กำไรโดยประมาณต่อวิลล่า (฿15M − ที่ดิน ฿2.5M − ก่อสร้าง ฿8–12M)', value: '฿0.5–4.5M', highlight: true },
   ],
   calcNote: 'ตัวอย่างเพื่อประกอบความเข้าใจ — ผลตอบแทนจริงขึ้นอยู่กับต้นทุนก่อสร้าง ใบอนุญาตแบ่งแปลง และสภาวะตลาด',
 }

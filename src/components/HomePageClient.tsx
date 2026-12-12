@@ -359,7 +359,7 @@ export default function HomePageClient({ previewListings }: Props) {
             { valueKey: 'statsBeachValue', labelKey: 'statsBeachLabel' },
           ].map((item) => (
             <div key={item.valueKey}>
-              <p className="text-2xl md:text-3xl font-bold text-amber-600" style={{ fontFamily: 'Playfair Display, serif' }}>
+              <p data-countup className="text-2xl md:text-3xl font-bold text-amber-600" style={{ fontFamily: 'Playfair Display, serif' }}>
                 {t(item.valueKey)}
               </p>
               <p className="text-[#5C5247] text-sm mt-1">{t(item.labelKey)}</p>

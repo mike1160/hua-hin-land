@@ -6,6 +6,14 @@ import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server
 import { notFound } from 'next/navigation'
 import LegalFooterBar from '@/components/LegalFooterBar'
 import CookieConsent from '@/components/CookieConsent'
+import SiteMotion from '@/components/SiteMotion'
+import SlideInCta from '@/components/SlideInCta'
+
+const SLIDE_IN: Record<string, { eyebrow: string; title: string; cta: string; close: string }> = {
+  en: { eyebrow: 'Development plan', title: 'What can you build on 4 rai 2 ngan? 7 plans with worked numbers', cta: 'See the plans', close: 'Close' },
+  nl: { eyebrow: 'Ontwikkelplan', title: 'Wat kun je bouwen op 4 rai 2 ngan? 7 plannen met rekenvoorbeelden', cta: 'Bekijk de plannen', close: 'Sluiten' },
+  de: { eyebrow: 'Entwicklungsplan', title: 'Was lässt sich auf 4 Rai 2 Ngan bauen? 7 Pläne mit Rechenbeispielen', cta: 'Pläne ansehen', close: 'Schließen' },
+}
 import HtmlLang from '@/components/HtmlLang'
 import { routing } from '@/i18n/routing'
 
@@ -84,6 +92,16 @@ export default async function LocaleLayout({ children, params }: Props) {
       {children}
       <LegalFooterBar />
       <CookieConsent />
+      <SiteMotion />
+      <SlideInCta
+        storageKey="hhl-plan-slidein"
+        eyebrow={(SLIDE_IN[locale] ?? SLIDE_IN.en).eyebrow}
+        title={(SLIDE_IN[locale] ?? SLIDE_IN.en).title}
+        cta={(SLIDE_IN[locale] ?? SLIDE_IN.en).cta}
+        closeLabel={(SLIDE_IN[locale] ?? SLIDE_IN.en).close}
+        href={locale === 'en' ? '/info/development-plan' : `/${locale}/info/development-plan`}
+        paths={[locale === 'en' ? '/' : `/${locale}`, '/']}
+      />
       <Analytics />
     </NextIntlClientProvider>
   )
