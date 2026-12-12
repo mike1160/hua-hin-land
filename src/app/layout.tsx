@@ -42,7 +42,7 @@ const realEstateListingLd = {
     availability: 'https://schema.org/InStock',
     seller: {
       '@type': 'Person',
-      name: 'Peeeraphat',
+      name: 'Thanathip',
       telephone: '+66-65-901-2984',
     },
   },
