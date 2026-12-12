@@ -738,6 +738,14 @@ export default function HomePageClient({ previewListings }: Props) {
               </Link>
             ))}
           </div>
+          <div className="mt-8 text-center">
+            <Link
+              href="/info/development-plan"
+              className="inline-flex items-center gap-2 min-h-[52px] px-7 rounded-xl bg-[#1A2744] text-white font-semibold transition-all duration-200 hover:bg-[#C8973A] hover:-translate-y-0.5 hover:shadow-lg"
+            >
+              {({ nl: 'Bekijk alle 7 ontwikkelplannen met rekenvoorbeelden', de: 'Alle 7 Entwicklungspläne mit Rechenbeispielen ansehen' } as Record<string, string>)[locale] ?? 'See all 7 development plans with worked numbers'} →
+            </Link>
+          </div>
         </div>
       </section>
 

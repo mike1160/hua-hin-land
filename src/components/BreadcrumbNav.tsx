@@ -11,6 +11,7 @@ type Crumb = {
 const PAGE_TITLE_KEYS: Record<string, string> = {
   // info
   size: 'pages.size',
+  'development-plan': 'pages.developmentPlan',
   chanote: 'pages.chanote',
   'chanote-vs-nor-sor': 'pages.chanoteVsNorSor',
   terrain: 'pages.terrain',
