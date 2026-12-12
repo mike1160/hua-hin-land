@@ -72,7 +72,7 @@ export default function BoutiqueDevelopmentPage() {
 
       <section className="relative overflow-hidden py-20 md:py-28">
         <div className="absolute inset-0">
-          <img src="/lifestyle1.jpg" alt={t('calcTitle')} className="w-full h-full object-cover" style={{ objectPosition: 'center center' }} />
+          <img loading="lazy" decoding="async" src="/lifestyle1.jpg" alt={t('calcTitle')} className="w-full h-full object-cover" style={{ objectPosition: 'center center' }} />
           <div
             className="absolute inset-0"
             style={{

@@ -32,7 +32,7 @@ export default function ScandinaviansPage() {
       {/* HERO */}
       <section className="relative min-h-[85vh] md:min-h-[90vh] flex items-end">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo2.jpg"
             alt={t('heroAlt')}
             className="w-full h-full object-cover"
@@ -104,7 +104,7 @@ export default function ScandinaviansPage() {
       {/* LIFESTYLE PHOTO */}
       <section className="relative min-h-[60vh] md:min-h-[70vh] flex items-end">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/lifestyle1.jpg"
             alt={t('lifestyleTitle')}
             className="w-full h-full object-cover"
@@ -197,7 +197,7 @@ export default function ScandinaviansPage() {
       {/* HEALTH — photo1 */}
       <section className="relative overflow-hidden py-20 md:py-28">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo1.jpg"
             alt={t('healthTitle')}
             className="w-full h-full object-cover"
@@ -257,7 +257,7 @@ export default function ScandinaviansPage() {
       {/* CTA — full-bleed photo + navy + gold LINE */}
       <section className="relative min-h-[70vh] flex items-center">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo4.jpg"
             alt={t('ctaTitle')}
             className="w-full h-full object-cover"

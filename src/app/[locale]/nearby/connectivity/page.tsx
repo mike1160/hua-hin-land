@@ -22,7 +22,7 @@ export default function ConnectivityNearby() {
 
       <div className="relative h-72 flex items-end pb-10 px-6">
         <div className="absolute inset-0">
-          <img src="/photo6.jpg" alt={t('heroAlt')} className="w-full h-full object-cover" style={{objectPosition: 'center 50%'}} />
+          <img loading="lazy" decoding="async" src="/photo6.jpg" alt={t('heroAlt')} className="w-full h-full object-cover" style={{objectPosition: 'center 50%'}} />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.35) 70%, #FAF7F0 100%)'}} />
         </div>
         <div className="relative z-10 max-w-3xl">
@@ -89,8 +89,8 @@ export default function ConnectivityNearby() {
         />
 
         <figure>
-          <img
-            src="/satellite.png"
+          <img loading="lazy" decoding="async"
+            src="/satellite.jpg"
             alt={t('satelliteAlt')}
             className="rounded-xl w-full aspect-video object-cover border border-[#E8E2D6]"
           />

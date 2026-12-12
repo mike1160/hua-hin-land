@@ -86,7 +86,7 @@ export default function AmericanRetireesPage() {
       {/* HERO */}
       <section className="relative min-h-[75vh] md:min-h-[85vh] flex items-end">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/lifestyle1.jpg"
             alt={t('heroAlt')}
             className="w-full h-full object-cover"
@@ -129,7 +129,7 @@ export default function AmericanRetireesPage() {
       {/* WHY AMERICANS */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/neighbourhood.jpg"
             alt={t('whyAlt')}
             className="w-full h-full object-cover"
@@ -372,7 +372,7 @@ export default function AmericanRetireesPage() {
       {/* CTA — full bleed */}
       <section id="plot" className="relative min-h-[65vh] flex items-center scroll-mt-24">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo2.jpg"
             alt={t('ctaAlt')}
             className="w-full h-full object-cover"

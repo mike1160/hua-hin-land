@@ -17,7 +17,7 @@ export default function GolfNearby() {
 
       <div className="relative h-72 flex items-end pb-10 px-6">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo1.jpg"
             alt={t('heroAlt')}
             className="w-full h-full object-cover"
@@ -40,7 +40,7 @@ export default function GolfNearby() {
       </div>
       <div className="max-w-3xl mx-auto px-6 py-12 space-y-8">
         <figure>
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo2.jpg"
             alt={t('heroAlt')}
             className="rounded-xl w-full aspect-video object-cover border border-[#E8E2D6]"

@@ -51,7 +51,7 @@ export default function PrivateEstatePage() {
 
       <section className="relative min-h-[55vh] md:min-h-[65vh] flex items-end">
         <div className="absolute inset-0">
-          <img src="/photo5.jpg" alt={t('whyTitle')} className="w-full h-full object-cover" style={{ objectPosition: 'center 45%' }} />
+          <img loading="lazy" decoding="async" src="/photo5.jpg" alt={t('whyTitle')} className="w-full h-full object-cover" style={{ objectPosition: 'center 45%' }} />
           <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.45)' }} />
           <div
             className="absolute inset-0"

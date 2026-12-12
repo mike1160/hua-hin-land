@@ -24,7 +24,7 @@ export default function Soi102PageClient() {
 
       <section className="relative min-h-[70vh] md:min-h-[80vh] flex items-end">
         <div className="absolute inset-0">
-          <img src="/neighbourhood.jpg" alt="" className="w-full h-full object-cover" style={{ objectPosition: 'center 40%' }} />
+          <img loading="lazy" decoding="async" src="/neighbourhood.jpg" alt="" className="w-full h-full object-cover" style={{ objectPosition: 'center 40%' }} />
           <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.45)' }} />
           <div
             className="absolute inset-0"

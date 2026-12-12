@@ -26,7 +26,7 @@ export default function Soi112Page() {
       {/* HERO */}
       <section className="relative min-h-[80vh] md:min-h-[90vh] flex items-end">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/neighbourhood.jpg"
             alt={t('heroAlt')}
             className="w-full h-full object-cover"
@@ -74,7 +74,7 @@ export default function Soi112Page() {
       {/* DEVELOPERS — dark photo */}
       <section className="relative overflow-hidden py-20 md:py-24">
         <div className="absolute inset-0">
-          <img src="/photo4.jpg" alt="" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/photo4.jpg" alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: 'rgba(26,39,68,0.88)' }} />
         </div>
         <div className="relative z-10 max-w-5xl mx-auto px-6">
@@ -124,7 +124,7 @@ export default function Soi112Page() {
       {/* COMPARE AREAS — photo cream overlay */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
-          <img src="/photo3.jpg" alt="" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/photo3.jpg" alt="" className="w-full h-full object-cover" />
           <div
             className="absolute inset-0"
             style={{
@@ -178,7 +178,7 @@ export default function Soi112Page() {
       {/* THIS LAND PHOTO */}
       <section className="relative min-h-[60vh] flex items-end">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo3.jpg"
             alt={t('thisPlotAlt')}
             className="w-full h-full object-cover"

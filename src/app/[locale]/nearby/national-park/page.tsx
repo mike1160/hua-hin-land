@@ -12,7 +12,7 @@ export default function NationalPark() {
     <main className="min-h-screen bg-[#FAF7F0] text-[#1A2744]">
       <div className="relative h-72 flex items-end pb-10 px-6">
         <div className="absolute inset-0">
-          <img src="/photo2.jpg" alt={t('heroAlt')} className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/photo2.jpg" alt={t('heroAlt')} className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.35) 70%, #FAF7F0 100%)'}} />
         </div>
         <div className="relative z-10 max-w-3xl">

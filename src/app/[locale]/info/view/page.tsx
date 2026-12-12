@@ -50,7 +50,7 @@ export default function ViewPage() {
 
       <section className="relative min-h-[55vh] md:min-h-[65vh] flex items-end">
         <div className="absolute inset-0">
-          <img src="/photo5.jpg" alt={t('goldenAlt')} className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/photo5.jpg" alt={t('goldenAlt')} className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.45)' }} />
           <div
             className="absolute inset-0"

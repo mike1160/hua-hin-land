@@ -118,7 +118,7 @@ export default function FaqPage() {
       {/* HERO */}
       <section className="relative min-h-[70vh] md:min-h-[80vh] flex items-end">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo2.jpg"
             alt={t('heroAlt')}
             className="w-full h-full object-cover"
@@ -178,7 +178,7 @@ export default function FaqPage() {
       {/* PHOTO BAND */}
       <section className="relative min-h-[40vh] flex items-center py-16 px-6">
         <div className="absolute inset-0">
-          <img src="/photo1.jpg" alt="" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/photo1.jpg" alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: 'rgba(26,39,68,0.75)' }} />
         </div>
         <div className="relative z-10 max-w-3xl mx-auto text-center">

@@ -18,7 +18,7 @@ export default function InfoHero({
   return (
     <section className="relative min-h-[85vh] md:min-h-[90vh] flex items-end">
       <div className="absolute inset-0">
-        <img src={image} alt={imageAlt} className="w-full h-full object-cover" style={{ objectPosition: imagePosition }} />
+        <img loading="eager" decoding="async" src={image} alt={imageAlt} className="w-full h-full object-cover" style={{ objectPosition: imagePosition }} />
         <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.45)' }} />
         <div
           className="absolute inset-0"

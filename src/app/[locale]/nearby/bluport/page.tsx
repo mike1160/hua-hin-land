@@ -12,7 +12,7 @@ export default function Bluport() {
     <main className="min-h-screen bg-[#FAF7F0] text-[#1A2744]">
       <div className="relative h-72 flex items-end pb-10 px-6">
         <div className="absolute inset-0">
-          <img src="/photo3.jpg" alt={t('heroAlt')} className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/photo3.jpg" alt={t('heroAlt')} className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.35) 70%, #FAF7F0 100%)'}} />
         </div>
         <div className="relative z-10 max-w-3xl">
@@ -40,12 +40,12 @@ export default function Bluport() {
           <p className="text-[#5C5247] text-sm leading-relaxed mb-6">{t('marketBody')}</p>
           <div className="grid md:grid-cols-2 gap-4">
             <div className="relative h-52 rounded-xl overflow-hidden border border-[#E8E2D6]">
-              <img src="/IMG_7806.JPG" alt={t('marketAlt')} className="absolute inset-0 w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
+              <img loading="lazy" decoding="async" src="/IMG_7806.JPG" alt={t('marketAlt')} className="absolute inset-0 w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
               <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px]" />
               <div className="absolute inset-0" style={{background: 'linear-gradient(to top, rgba(7,8,15,0.65) 0%, rgba(7,8,15,0.2) 100%)'}} />
             </div>
             <div className="relative h-52 rounded-xl overflow-hidden border border-[#E8E2D6]">
-              <img src="/IMG_7807.JPG" alt={t('marketInteriorAlt')} className="absolute inset-0 w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
+              <img loading="lazy" decoding="async" src="/IMG_7807.JPG" alt={t('marketInteriorAlt')} className="absolute inset-0 w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
               <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px]" />
               <div className="absolute inset-0" style={{background: 'linear-gradient(to top, rgba(7,8,15,0.65) 0%, rgba(7,8,15,0.2) 100%)'}} />
             </div>

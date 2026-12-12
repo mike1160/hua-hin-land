@@ -12,7 +12,7 @@ export default function Town() {
     <main className="min-h-screen bg-[#FAF7F0] text-[#1A2744]">
       <div className="relative h-72 flex items-end pb-10 px-6">
         <div className="absolute inset-0">
-          <img src="/IMG_7802.JPG" alt={t('heroAlt')} className="w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
+          <img loading="lazy" decoding="async" src="/IMG_7802.JPG" alt={t('heroAlt')} className="w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
           <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px]" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.35) 70%, #FAF7F0 100%)'}} />
         </div>
@@ -29,7 +29,7 @@ export default function Town() {
           <p className="text-[#5C5247] text-sm leading-relaxed">{t('differentBody2')}</p>
         </div>
         <div className="relative h-64 rounded-2xl overflow-hidden border border-[#E8E2D6]">
-          <img src="/IMG_7766.JPG" alt={t('nightlifeAlt')} className="absolute inset-0 w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
+          <img loading="lazy" decoding="async" src="/IMG_7766.JPG" alt={t('nightlifeAlt')} className="absolute inset-0 w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
           <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px]" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to top, rgba(7,8,15,0.75) 0%, rgba(7,8,15,0.25) 100%)'}} />
           <div className="absolute bottom-0 left-0 right-0 p-6">

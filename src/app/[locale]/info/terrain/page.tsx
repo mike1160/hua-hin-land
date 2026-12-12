@@ -63,7 +63,7 @@ export default function TerrainPage() {
 
       <section className="relative overflow-hidden py-20 md:py-28">
         <div className="absolute inset-0">
-          <img src="/photo3.jpg" alt={t('terrainAlt')} className="w-full h-full object-cover" style={{ objectPosition: 'center 40%' }} />
+          <img loading="lazy" decoding="async" src="/photo3.jpg" alt={t('terrainAlt')} className="w-full h-full object-cover" style={{ objectPosition: 'center 40%' }} />
           <div
             className="absolute inset-0"
             style={{

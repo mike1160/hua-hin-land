@@ -66,7 +66,7 @@ export default function DisclaimerPage() {
 
       <div className="relative flex items-end pb-10 px-6 min-h-[280px]">
         <div className="absolute inset-0">
-          <img src="/photo1.jpg" alt="" className="w-full h-full object-cover" style={{objectPosition: 'center 40%'}} />
+          <img loading="lazy" decoding="async" src="/photo1.jpg" alt="" className="w-full h-full object-cover" style={{objectPosition: 'center 40%'}} />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.35) 70%, #FAF7F0 100%)'}} />
         </div>
         <div className="relative z-10 max-w-3xl mx-auto w-full">

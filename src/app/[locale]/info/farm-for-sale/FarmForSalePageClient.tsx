@@ -28,7 +28,7 @@ export default function FarmForSalePageClient() {
 
       <section className="relative min-h-[70vh] md:min-h-[80vh] flex items-end">
         <div className="absolute inset-0">
-          <img src="/photo4.jpg" alt="" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/photo4.jpg" alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.45)' }} />
           <div
             className="absolute inset-0"

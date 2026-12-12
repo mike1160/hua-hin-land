@@ -25,7 +25,7 @@ export default function ChanoteVsNorSorPage() {
       {/* HERO */}
       <section className="relative min-h-[75vh] md:min-h-[85vh] flex items-end">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/chanote.jpg"
             alt={t('heroAlt')}
             className="w-full h-full object-cover"
@@ -110,7 +110,7 @@ export default function ChanoteVsNorSorPage() {
       {/* PULL QUOTE — photo */}
       <section className="relative min-h-[50vh] flex items-center py-20 px-6">
         <div className="absolute inset-0">
-          <img src="/photo2.jpg" alt="" className="w-full h-full object-cover" style={{ objectPosition: 'center 45%' }} />
+          <img loading="lazy" decoding="async" src="/photo2.jpg" alt="" className="w-full h-full object-cover" style={{ objectPosition: 'center 45%' }} />
           <div className="absolute inset-0" style={{ background: 'rgba(26,39,68,0.78)' }} />
         </div>
         <div className="relative z-10 max-w-3xl mx-auto text-center">
@@ -167,7 +167,7 @@ export default function ChanoteVsNorSorPage() {
       {/* STATS */}
       <section className="relative overflow-hidden py-16">
         <div className="absolute inset-0">
-          <img src="/photo4.jpg" alt="" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/photo4.jpg" alt="" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: 'rgba(26,39,68,0.85)' }} />
         </div>
         <div className="relative z-10 max-w-5xl mx-auto px-6">

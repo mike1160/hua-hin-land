@@ -119,7 +119,7 @@ export default function WhyHuaHinPage() {
 
       <section className="relative min-h-[88vh] md:min-h-[92vh] flex items-end">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo2.jpg"
             alt={t('heroAlt')}
             className="w-full h-full object-cover"
@@ -165,7 +165,7 @@ export default function WhyHuaHinPage() {
 
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/neighbourhood.jpg"
             alt={t('royalAlt')}
             className="w-full h-full object-cover"
@@ -207,7 +207,7 @@ export default function WhyHuaHinPage() {
 
       <section className="relative overflow-hidden bg-[#1A2744]">
         <div className="absolute inset-0 opacity-35">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo3.jpg"
             alt={t('golfAlt')}
             className="w-full h-full object-cover"
@@ -346,7 +346,7 @@ export default function WhyHuaHinPage() {
 
       <section className="relative overflow-hidden bg-[#1A2744]">
         <div className="absolute inset-0 opacity-25">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo6.jpg"
             alt={t('airportAlt')}
             className="w-full h-full object-cover"
@@ -479,7 +479,7 @@ export default function WhyHuaHinPage() {
 
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/lifestyle2.jpg"
             alt={t('expatAlt')}
             className="w-full h-full object-cover"
@@ -574,7 +574,7 @@ export default function WhyHuaHinPage() {
         </div>
 
         <div className="mt-10 relative overflow-hidden rounded-[16px] border border-[#E8E2D6]">
-          <img src="/satellite.png" alt={t('investmentAlt')} className="w-full h-48 md:h-64 object-cover" />
+          <img loading="lazy" decoding="async" src="/satellite.jpg" alt={t('investmentAlt')} className="w-full h-48 md:h-64 object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#1A2744]/80 to-transparent" />
           <p className="absolute bottom-4 left-5 right-5 text-white text-sm md:text-base font-medium">
             {t('investment.caption')}
@@ -584,7 +584,7 @@ export default function WhyHuaHinPage() {
 
       <section className="relative min-h-[70vh] flex items-center">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo2.jpg"
             alt={t('ctaAlt')}
             className="w-full h-full object-cover"

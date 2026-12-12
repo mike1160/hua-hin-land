@@ -5,7 +5,7 @@ export default function MarketVillage() {
     <main className="min-h-screen bg-[#FAF7F0] text-[#1A2744]">
       <div className="relative h-72 flex items-end pb-10 px-6">
         <div className="absolute inset-0">
-          <img src="/IMG_7806.JPG" alt="Market Village" className="w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
+          <img loading="lazy" decoding="async" src="/IMG_7806.JPG" alt="Market Village" className="w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
           <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px]" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.35) 70%, #FAF7F0 100%)'}} />
         </div>
@@ -17,7 +17,7 @@ export default function MarketVillage() {
       </div>
       <div className="max-w-3xl mx-auto px-6 py-12 space-y-8">
         <div className="relative h-72 rounded-2xl overflow-hidden border border-[#E8E2D6]">
-          <img src="/IMG_7807.JPG" alt="Market Village interior" className="absolute inset-0 w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
+          <img loading="lazy" decoding="async" src="/IMG_7807.JPG" alt="Market Village interior" className="absolute inset-0 w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
           <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px]" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to top, rgba(7,8,15,0.7) 0%, rgba(7,8,15,0.25) 100%)'}} />
         </div>

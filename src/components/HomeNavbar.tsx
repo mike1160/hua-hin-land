@@ -190,17 +190,6 @@ export default function HomeNavbar() {
           </div>
 
           <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
-            <div className="hidden md:flex flex-col items-end leading-tight">
-              <a
-                href="https://allesis.nl"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[10px] text-[#5C5247] hover:text-[#C8973A] transition-colors"
-              >
-                {t('webdesignBy')}
-              </a>
-              <span className="text-[9px] text-[#5C5247]">{t('webdesignTag')}</span>
-            </div>
             <LanguageSwitcher />
             <button
               type="button"

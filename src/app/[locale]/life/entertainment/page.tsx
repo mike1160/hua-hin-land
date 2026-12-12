@@ -3,7 +3,7 @@ export default function Entertainment() {
     <main className="min-h-screen bg-[#FAF7F0] text-[#1A2744]">
       <div className="relative h-72 flex items-end pb-10 px-6">
         <div className="absolute inset-0">
-          <img src="/IMG_5842.JPG" alt="restaurant and nightlife" className="w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
+          <img loading="lazy" decoding="async" src="/IMG_5842.JPG" alt="restaurant and nightlife" className="w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(1px) saturate(1.1)'}} />
           <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px]" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.35) 70%, #FAF7F0 100%)'}} />
         </div>

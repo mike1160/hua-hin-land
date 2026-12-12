@@ -64,7 +64,7 @@ export default function CookieConsent() {
     >
       <div className="flex flex-col sm:flex-row w-full min-h-[140px] sm:min-h-[160px] shadow-[0_-8px_32px_rgba(26,39,68,0.18)] overflow-hidden">
         <div className="relative w-full sm:w-[30%] h-28 sm:h-auto sm:min-h-[160px] flex-shrink-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/images/photo2.jpg"
             alt=""
             className="absolute inset-0 w-full h-full object-cover"

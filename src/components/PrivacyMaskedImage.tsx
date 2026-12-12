@@ -19,7 +19,7 @@ export default function PrivacyMaskedImage({
 
   return (
     <div className={`relative overflow-hidden ${className}`}>
-      <img
+      <img loading="lazy" decoding="async"
         src={src}
         alt={alt}
         className={`w-full h-full object-cover ${imgClassName}`}
@@ -30,7 +30,7 @@ export default function PrivacyMaskedImage({
         style={{ width: maskWidth }}
         aria-hidden="true"
       >
-        <img
+        <img loading="lazy" decoding="async"
           src={src}
           alt=""
           className="absolute top-0 right-0 h-full max-w-none blur-2xl scale-110"

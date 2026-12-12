@@ -24,7 +24,7 @@ export default function InfoPhotoCta({
   return (
     <section className="relative min-h-[70vh] flex items-center">
       <div className="absolute inset-0">
-        <img src={image} alt={imageAlt ?? title} className="w-full h-full object-cover" style={{ objectPosition: imagePosition }} />
+        <img loading="lazy" decoding="async" src={image} alt={imageAlt ?? title} className="w-full h-full object-cover" style={{ objectPosition: imagePosition }} />
         <div
           className="absolute inset-0"
           style={{ background: 'linear-gradient(to top, rgba(26,39,68,0.92) 0%, rgba(26,39,68,0.65) 100%)' }}

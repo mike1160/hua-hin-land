@@ -270,7 +270,7 @@ export default function HomePageClient({ previewListings }: Props) {
       {lightbox && (
         <div className="fixed inset-0 bg-black/95 z-50 flex items-center justify-center p-4 cursor-pointer" onClick={() => setLightbox(null)}>
           <button className="absolute top-6 right-6 text-white text-5xl font-thin leading-none hover:text-[#C8973A] transition-colors">×</button>
-          <img src={lightbox} alt="" className="max-w-full max-h-[90vh] object-contain rounded-lg" onClick={e => e.stopPropagation()} />
+          <img loading="lazy" decoding="async" src={lightbox} alt="" className="max-w-full max-h-[90vh] object-contain rounded-lg" onClick={e => e.stopPropagation()} />
         </div>
       )}
 
@@ -279,8 +279,8 @@ export default function HomePageClient({ previewListings }: Props) {
       {/* HERO — fullscreen photo, luxury clean */}
       <section className="relative min-h-screen flex flex-col">
         <div className="absolute inset-0">
-          <img src="/photo2.jpg" alt="hero" className="w-full h-full object-cover" />
-          <div className="absolute inset-0" style={{background: 'rgba(0,0,0,0.25)'}} />
+          <img loading="eager" decoding="async" src="/photo2.jpg" alt="Golden hour over the 4 rai 2 ngan Chanote plot, Soi 112, Hua Hin" className="w-full h-full object-cover" />
+          <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.35) 35%, rgba(0,0,0,0.65) 100%)'}} />
         </div>
         <div className="relative z-10 max-w-5xl mx-auto w-full px-6 pt-[35vh] pb-24">
           <div className="inline-flex items-center rounded-full px-4 py-1.5 text-xs text-white/90 mb-3 font-medium tracking-wide bg-white/20 border border-white/30 backdrop-blur-sm">
@@ -539,7 +539,7 @@ export default function HomePageClient({ previewListings }: Props) {
           <p className="text-[#5C5247] text-sm mb-6">{t('galleryHint')}</p>
 
           <div className="relative group rounded-2xl overflow-hidden" style={{height: '520px'}}>
-            <img
+            <img loading="lazy" decoding="async"
               src={slides[slideIndex].src}
               alt={t(slides[slideIndex].captionKey)}
               className="w-full h-full object-cover cursor-pointer transition-opacity duration-300"
@@ -569,7 +569,7 @@ export default function HomePageClient({ previewListings }: Props) {
                 onClick={() => setSlideIndex(i)}
                 className={`flex-shrink-0 w-20 h-14 rounded-lg overflow-hidden border-2 transition-all ${slideIndex === i ? 'border-[#C8973A] opacity-100' : 'border-transparent opacity-50 hover:opacity-80'}`}
               >
-                <img src={slide.src} alt="" className="w-full h-full object-cover" />
+                <img loading="lazy" decoding="async" src={slide.src} alt={t(slide.captionKey)} className="w-full h-full object-cover" />
               </button>
             ))}
           </div>
@@ -599,7 +599,7 @@ export default function HomePageClient({ previewListings }: Props) {
               className="relative group overflow-hidden rounded-2xl border border-white/10 hover:border-[#C8973A]/50 transition-all duration-300 cursor-pointer block"
               style={{minHeight: '160px'}}
             >
-              <img src={card.img} alt="" className="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" />
+              <img loading="lazy" decoding="async" src={card.img} alt={t(card.labelKey)} className="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" />
               <div className="absolute inset-0" style={{background: 'rgba(0,0,0,0.35)'}} />
               <div className="relative p-6">
                 <div className="text-2xl mb-4 drop-shadow-md">{card.icon}</div>
@@ -633,7 +633,7 @@ export default function HomePageClient({ previewListings }: Props) {
         <div className="max-w-5xl mx-auto">
           <h2 className="text-4xl font-display font-bold mb-8 text-[#1A2744]" style={{fontFamily: 'Playfair Display, serif'}}>{t('birdsEye')}</h2>
           <div className="max-w-2xl mx-auto">
-            <video controls className="w-full rounded-2xl border border-white/10" poster="/photo1.jpg">
+            <video controls preload="none" className="w-full rounded-2xl border border-white/10" poster="/photo1.jpg">
               <source src="/video1.mp4" type="video/mp4" />
             </video>
           </div>
@@ -643,7 +643,7 @@ export default function HomePageClient({ previewListings }: Props) {
       {/* LIFESTYLE — fullscreen photo background */}
       <section className="relative min-h-screen flex items-center py-24">
         <div className="absolute inset-0">
-          <img src="/lifestyle1.jpg" alt="lifestyle" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/lifestyle1.jpg" alt="lifestyle" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.35) 55%, rgba(0,0,0,0.35) 100%)'}} />
         </div>
         <div className="relative z-10 max-w-5xl mx-auto px-6 w-full">
@@ -668,7 +668,7 @@ export default function HomePageClient({ previewListings }: Props) {
       {/* LIFESTYLE PHOTO 2 — jazz */}
       <section className="relative h-96 flex items-end pb-12">
         <div className="absolute inset-0">
-          <img src="/lifestyle2.jpg" alt="jazz" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/lifestyle2.jpg" alt="jazz" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to top, #FAF7F0 0%, rgba(0,0,0,0.35) 55%, transparent 100%)'}} />
         </div>
         <div className="relative z-10 max-w-5xl mx-auto px-6 w-full">
@@ -680,7 +680,7 @@ export default function HomePageClient({ previewListings }: Props) {
       {/* NEIGHBOURHOOD — Botanica, fullscreen */}
       <section className="relative min-h-[80vh] flex items-center py-24">
         <div className="absolute inset-0">
-          <img src="/neighbourhood.jpg" alt="neighbourhood" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/neighbourhood.jpg" alt="neighbourhood" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to right, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.22) 35%, rgba(0,0,0,0.1) 65%, transparent 100%)'}} />
         </div>
         <div className="relative z-10 max-w-5xl mx-auto px-6 w-full">
@@ -723,7 +723,7 @@ export default function HomePageClient({ previewListings }: Props) {
           <div className="grid md:grid-cols-3 gap-5">
             {devCards.map((card) => (
               <Link key={card.href} href={card.href} className="group relative block overflow-hidden rounded-2xl border border-black/8 hover:border-[#C8973A]/50 cursor-pointer hover:shadow-lg hover:shadow-[#C8973A]/10 transition-all duration-200 min-h-[220px]">
-                <img src={card.img} alt="" className="absolute inset-0 w-full h-full object-cover" style={{objectPosition: 'center center'}} />
+                <img loading="lazy" decoding="async" src={card.img} alt={t(card.titleKey)} className="absolute inset-0 w-full h-full object-cover" style={{objectPosition: 'center center'}} />
                 <div className="absolute inset-0" style={{background: 'rgba(0,0,0,0.35)'}} />
                 <div className="relative z-10 p-6 pb-10">
                   <div className="text-3xl mb-3 drop-shadow-md">{card.icon}</div>
@@ -744,7 +744,7 @@ export default function HomePageClient({ previewListings }: Props) {
       {/* DISTANCES — photo background */}
       <section className="relative py-24 overflow-hidden">
         <div className="absolute inset-0">
-          <img src="/photo3.jpg" alt="aerial" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/photo3.jpg" alt="aerial" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, #FAF7F0 0%, rgba(0,0,0,0.35) 18%, rgba(0,0,0,0.35) 82%, #FAF7F0 100%)'}} />
         </div>
         <div className="relative z-10 max-w-5xl mx-auto px-6">
@@ -779,7 +779,7 @@ export default function HomePageClient({ previewListings }: Props) {
 
       <section className="relative py-24 overflow-hidden">
         <div className="absolute inset-0">
-          <img src="/seven-eleven.jpg" alt="7-Eleven" className="w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(2px) saturate(1.2)'}} />
+          <img loading="lazy" decoding="async" src="/seven-eleven.jpg" alt="7-Eleven" className="w-full h-full object-cover" style={{objectPosition: 'center center', filter: 'blur(2px) saturate(1.2)'}} />
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, #FAF7F0 0%, rgba(0,0,0,0.35) 20%, rgba(0,0,0,0.35) 80%, #FAF7F0 100%)'}} />
         </div>
         <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
@@ -1029,7 +1029,7 @@ export default function HomePageClient({ previewListings }: Props) {
       {/* FINAL CTA — photo background */}
       <section className="relative py-32">
         <div className="absolute inset-0">
-          <img src="/photo2.jpg" alt="sunset cta" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/photo2.jpg" alt="sunset cta" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{background: 'rgba(0,0,0,0.35)'}} />
         </div>
         <div className="relative z-10 max-w-2xl mx-auto px-6 text-center">

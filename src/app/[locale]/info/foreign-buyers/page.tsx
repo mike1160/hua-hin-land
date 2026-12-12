@@ -28,7 +28,7 @@ export default function ForeignBuyersPage() {
       {/* HERO */}
       <section className="relative min-h-[75vh] md:min-h-[85vh] flex items-end">
         <div className="absolute inset-0">
-          <img
+          <img loading="lazy" decoding="async"
             src="/photo1.jpg"
             alt={t('heroAlt')}
             className="w-full h-full object-cover"
@@ -76,7 +76,7 @@ export default function ForeignBuyersPage() {
       {/* LEGAL OPTIONS — photo band */}
       <section className="relative overflow-hidden py-20 md:py-24">
         <div className="absolute inset-0">
-          <img src="/photo3.jpg" alt="" className="w-full h-full object-cover" style={{ objectPosition: 'center 40%' }} />
+          <img loading="lazy" decoding="async" src="/photo3.jpg" alt="" className="w-full h-full object-cover" style={{ objectPosition: 'center 40%' }} />
           <div className="absolute inset-0" style={{ background: 'rgba(26,39,68,0.88)' }} />
         </div>
         <div className="relative z-10 max-w-5xl mx-auto px-6">
@@ -142,7 +142,7 @@ export default function ForeignBuyersPage() {
       {/* COSTS — cream stats */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
-          <img src="/neighbourhood.jpg" alt="" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="/neighbourhood.jpg" alt="" className="w-full h-full object-cover" />
           <div
             className="absolute inset-0"
             style={{

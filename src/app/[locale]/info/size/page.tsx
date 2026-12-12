@@ -81,7 +81,7 @@ export default function SizePage() {
 
       <section className="relative overflow-hidden py-20 md:py-28">
         <div className="absolute inset-0">
-          <img src="/neighbourhood.jpg" alt={t('buildTitle')} className="w-full h-full object-cover" style={{ objectPosition: 'center 40%' }} />
+          <img loading="lazy" decoding="async" src="/neighbourhood.jpg" alt={t('buildTitle')} className="w-full h-full object-cover" style={{ objectPosition: 'center 40%' }} />
           <div
             className="absolute inset-0"
             style={{

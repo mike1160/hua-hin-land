@@ -70,7 +70,7 @@ export default function AccessPage() {
 
       <section className="relative overflow-hidden py-20 md:py-28">
         <div className="absolute inset-0">
-          <img src="/photo1.jpg" alt={t('quietAlt')} className="w-full h-full object-cover" style={{ objectPosition: 'center 35%' }} />
+          <img loading="lazy" decoding="async" src="/photo1.jpg" alt={t('quietAlt')} className="w-full h-full object-cover" style={{ objectPosition: 'center 35%' }} />
           <div
             className="absolute inset-0"
             style={{
