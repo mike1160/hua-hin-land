@@ -4,6 +4,8 @@ import { useState, useEffect } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import HomeNavbar from '@/components/HomeNavbar'
 import LineButton from '@/components/LineButton'
+import HuaHinLive from '@/components/HuaHinLive'
+import { HeroSky, SplitWords, ScrollCue } from '@/components/HeroWow'
 import { Link } from '@/i18n/navigation'
 import { LINE_AGENT_URL, AGENT_PHONE, AGENT_PHONE_DISPLAY } from '@/lib/contact'
 import { truncateText, type PublicListing } from '@/lib/listings'
@@ -278,11 +280,14 @@ export default function HomePageClient({ previewListings }: Props) {
 
       {/* HERO — fullscreen photo, luxury clean */}
       <section className="relative min-h-screen flex flex-col">
-        <div className="absolute inset-0">
-          <img loading="eager" decoding="async" src="/photo2.jpg" alt="Golden hour over the 4 rai 2 ngan Chanote plot, Soi 112, Hua Hin" className="w-full h-full object-cover" />
+        <div className="absolute inset-0 overflow-hidden">
+          <div data-parallax className="absolute inset-0 will-change-transform">
+            <img loading="eager" decoding="async" src="/photo2.jpg" alt="Golden hour over the 4 rai 2 ngan Chanote plot, Soi 112, Hua Hin" className="w-full h-full object-cover hw-kenburns" />
+          </div>
           <div className="absolute inset-0" style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.35) 35%, rgba(0,0,0,0.65) 100%)'}} />
+          <HeroSky locale={locale} />
         </div>
-        <div className="relative z-10 max-w-5xl mx-auto w-full px-6 pt-[35vh] pb-24">
+        <div className="relative z-10 max-w-5xl mx-auto w-full px-6 pt-[30vh] pb-10">
           <div className="inline-flex items-center rounded-full px-4 py-1.5 text-xs text-white/90 mb-3 font-medium tracking-wide bg-white/20 border border-white/30 backdrop-blur-sm">
             {t('marketplaceBadge')}
           </div>
@@ -293,7 +298,7 @@ export default function HomePageClient({ previewListings }: Props) {
             className="text-5xl md:text-7xl font-display font-bold leading-[1.1] mb-5 text-white max-w-4xl"
             style={{fontFamily: 'Playfair Display, serif', textShadow: '0 2px 8px rgba(0,0,0,0.5)'}}
           >
-            {t('hook')}
+            <SplitWords text={t('hook')} />
           </h1>
           <p
             className="text-white text-base md:text-lg mb-10 tracking-wide font-normal"
@@ -313,7 +318,7 @@ export default function HomePageClient({ previewListings }: Props) {
               href="https://www.thaiplot.com/listings"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center min-h-[52px] font-semibold px-8 py-3.5 rounded-xl text-base md:text-lg transition-all bg-amber-600 hover:bg-amber-700 text-white border border-amber-600"
+              className="hw-shine inline-flex items-center justify-center min-h-[52px] font-semibold px-8 py-3.5 rounded-xl text-base md:text-lg transition-all bg-amber-600 hover:bg-amber-700 text-white border border-amber-600"
             >
               {t('viewAllListings')}
             </a>
@@ -347,6 +352,10 @@ export default function HomePageClient({ previewListings }: Props) {
             {' · '}
             <a href="https://data.hua-hin-land.com" target="_blank" rel="noopener noreferrer" className="text-white underline underline-offset-2 hover:text-[#C8973A] transition-colors">{t('learnVerify')}</a>
           </p>
+        </div>
+        <div className="relative z-10 max-w-5xl mx-auto w-full px-6 pb-8">
+          <HuaHinLive locale={locale} />
+          <ScrollCue className="mt-6" />
         </div>
       </section>
 
